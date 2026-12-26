@@ -1,121 +1,23 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge"> <!-- Added for compatibility -->
-    <link rel="stylesheet" href="css/main.css">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/all.css" integrity="sha384-hWVjflwFxL6sNzntih27bfxkr27PmbbK/iSvJ+a4+0owXq79v+lsFkW54bOGbiDQ"
-        crossorigin="anonymous">
-    <title>View My Work</title> <!-- More descriptive title -->
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected software, web and machine learning projects by Samir Tha.">
+  <meta name="theme-color" content="#0b0d10"><title>Projects — Samir Tha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/main.css">
 </head>
-
 <body>
-    <header>
-        <div class="menu-btn">
-            <div class="btn-line"></div>
-            <div class="btn-line"></div>
-            <div class="btn-line"></div>
-        </div>
-
-        <nav class="menu">
-            <div class="menu-branding">
-                <div class="portrait"></div> <!-- Added branding section -->
-            </div>
-            <ul class="menu-nav">
-                <li class="nav-item">
-                    <a href="index.html" class="nav-link">
-                        Home
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a href="about.html" class="nav-link">
-                        About Me
-                    </a>
-                </li>
-                <li class="nav-item current">
-                    <a href="work.html" class="nav-link">
-                        My Work
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a href="contact.html" class="nav-link">
-                        How To Reach Me
-                    </a>
-                </li>
-            </ul>
-        </nav>
-    </header>
-
-    <main id="work">
-        <h1 class="lg-heading">
-            My <span class="text-secondary">Work</span>
-        </h1>
-        <h2 class="sm-heading">
-Check Out Some of My Projects...
-        </h2>
-        <div class="projects">
-           <div class="item">
-            <a href="#">
-               <img src="img/projects/project1.jpg" alt="Project"> 
-            </a>
-            <a href="#" class="btn-light">
-                <i class="fas fa-eye"></i>Project
-            </a>
-            <a href="#" class="btn-dark">
-                <i class="fab fa-github"></i>Github
-            </a>
-           </div>
-           <div class="item">
-            <a href="#">
-               <img src="img/projects/project2.jpg" alt="Project"> 
-            </a>
-            <a href="#" class="btn-light">
-                <i class="fas fa-eye"></i>Project
-            </a>
-            <a href="#" class="btn-dark">
-                <i class="fab fa-github"></i>Github
-            </a>
-           </div>
-           <div class="item">
-            <a href="#">
-               <img src="img/projects/project3.jpg" alt="Project"> 
-            </a>
-            <a href="#" class="btn-light">
-                <i class="fas fa-eye"></i>Project
-            </a>
-            <a href="#" class="btn-dark">
-                <i class="fab fa-github"></i>Github
-            </a>
-           </div>
-           <div class="item">
-            <a href="#">
-               <img src="img/projects/project4.jpg" alt="Project"> 
-            </a>
-            <a href="#" class="btn-light">
-                <i class="fas fa-eye"></i>Project
-            </a>
-            <a href="#" class="btn-dark">
-                <i class="fab fa-github"></i>Github
-            </a>
-           </div>
-           <div class="item">
-            <a href="#!">
-               <img src="img/projects/project5.jpg" alt="Project"> 
-            </a>
-            <a href="#" class="btn-light">
-                <i class="fas fa-eye"></i>Project
-            </a>
-            <a href="#" class="btn-dark">
-                <i class="fab fa-github"></i>Github
-            </a>
-           </div>
-            </div>
-    </main>
-<footer id="main-footer">
-Copyright &copy: 2024
-</footer>
-    <script src="js/main.js"></script>
-</body>
-</html>
+  <header class="site-header"><a class="brand" href="index.html">ST<span>.</span></a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button><nav class="site-nav" id="site-nav"><a href="index.html">Home</a><a href="about.html">About</a><a class="active" href="work.html">Projects</a><a href="contact.html">Contact</a></nav><a class="header-link" href="contact.html">Let's talk <span>↗</span></a></header>
+  <main class="page-wrap inner-page">
+    <p class="eyebrow"><span class="status-dot"></span> A SELECTION OF MY WORK</p><h1 class="page-title">Learning by<br><span>building things.</span></h1>
+    <p class="page-intro">A collection of projects I've worked on while exploring programming, web development and machine learning. Each one is part of the learning process.</p>
+    <section class="projects-list">
+      <article class="project-row"><div class="project-symbol mark-cassette">SC<span>♪</span></div><div class="project-details"><p class="project-type">01 / PERSONAL PROJECT</p><h2>Sangeet Cassette</h2><p>A Nepali music player concept with a retro cassette-inspired interface, celebrating local music and a nostalgic listening experience.</p><div><span class="tag">Music</span><span class="tag">Frontend</span><span class="tag">UI design</span></div></div><span class="project-state">IN DEVELOPMENT</span></article>
+      <article class="project-row"><div class="project-symbol mark-crop">ML<span>↗</span></div><div class="project-details"><p class="project-type">02 / ACADEMIC · TEAM PROJECT</p><h2>Crop Recommendation System</h2><p>A machine-learning project that explores crop recommendations using agricultural data. Developed as a collaborative academic project.</p><div><span class="tag">Python</span><span class="tag">Machine learning</span><span class="tag">Jupyter</span></div><a class="card-link" href="https://github.com/samir-tha/Crop-Recommendation-System" target="_blank" rel="noopener noreferrer">View GitHub repository ↗</a></div></article>
+      <article class="project-row"><div class="project-symbol mark-snake">S<span>↗</span></div><div class="project-details"><p class="project-type">03 / PROGRAMMING PROJECT</p><h2>Snake Game</h2><p>A classic Snake game built in C++ with OpenGL, created to practise programming logic and graphics fundamentals.</p><div><span class="tag">C++</span><span class="tag">OpenGL</span></div><a class="card-link" href="https://github.com/samir-tha/snake-game-opengl-cpp" target="_blank" rel="noopener noreferrer">View GitHub repository ↗</a></div></article>
+    </section>
+    <p class="skill-note">Project descriptions are concise summaries. More details, screenshots and demos will be added as each project develops.</p>
+  </main>
+  <footer class="site-footer page-wrap"><a class="brand" href="index.html">ST<span>.</span></a><p>Designed & built with curiosity.</p><p>© <span class="year"></span> Samir Tha</p></footer><script src="js/main.js"></script>
+</body></html>
