@@ -1,97 +1,36 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge"> <!-- Added for compatibility -->
-    <link rel="stylesheet" href="css/main.css">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/all.css" integrity="sha384-hWVjflwFxL6sNzntih27bfxkr27PmbbK/iSvJ+a4+0owXq79v+lsFkW54bOGbiDQ"
-        crossorigin="anonymous">
-    <title>About Menu</title> <!-- More descriptive title -->
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn more about Samir Tha, a BSc CSIT student from Nepal interested in software development and AI.">
+  <meta name="theme-color" content="#0b0d10"><title>About — Samir Tha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
 </head>
-
 <body>
-    <header>
-        <div class="menu-btn">
-            <div class="btn-line"></div>
-            <div class="btn-line"></div>
-            <div class="btn-line"></div>
-        </div>
-
-        <nav class="menu">
-            <div class="menu-branding">
-                <div class="portrait"></div> <!-- Added branding section -->
-            </div>
-            <ul class="menu-nav">
-                <li class="nav-item">
-                    <a href="index.html" class="nav-link">
-                        Home
-                    </a>
-                </li>
-                <li class="nav-item current">
-                    <a href="about.html" class="nav-link">
-                        About Me
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a href="work.html" class="nav-link">
-                        My Work
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a href="contact.html" class="nav-link">
-                        How To Reach Me
-                    </a>
-                </li>
-            </ul>
-        </nav>
-    </header>
-
-    <main id="about">
-        <h1 class="lg-heading">
-            About <span class="text-secondary">Me</span>
-        </h1>
-        <h2 class="sm-heading">
-Let me tell you a few things...
-        </h2>
-        <div class="about-info">
-           <img src="img/portrait.jpg" alt="Samir Tha"
-           class="bio-image">
-
-           <div class="bio">
-            <h3 class="text-secondary">
-                BIO
-            </h3>
-            <p>
-I’m Samir, a passionate web developer, programmer, and designer. My journey in tech began with a curiosity about how things work behind the scenes, which quickly grew into a love for coding and building interactive digital experiences. I specialize in HTML, CSS, JavaScript, Python, C and more striving to blend functionality with visually engaging design. Beyond coding, I’m also an avid gamer and always eager to learn the latest in tech. I am not specialized in every aspect but will never hesitate to learn anything.  Let’s connect and create something amazing together!
-            </p>
-           </div>
-
-           <div class="job job-1">
-            <h3>123 webshop</h3>
-            <h6>Full Stack Developer</h6>
-            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eius reprehenderit labore, laborum consequuntur amet voluptate repellat mollitia sed nulla porro.</p>
-           </div>
-
-           <div class="job job-2">
-            <h3>CCRC</h3>
-            <h6>Front End Developer</h6>
-            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eius reprehenderit labore, laborum consequuntur amet voluptate repellat mollitia sed nulla porro.</p>
-           </div>
-
-           <div class="job job-3">
-            <h3>St.Xavier's COllge</h3>
-            <h6>Graphic Designer</h6>
-            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eius reprehenderit labore, laborum consequuntur amet voluptate repellat mollitia sed nulla porro.</p>
-           </div>
-        </div>
-       
-    </main>
-<footer id="main-footer">
-Copyright &copy: 2024
-</footer>
-    <script src="js/main.js"></script>
-</body>
-
-</html>
+  <header class="site-header"><a class="brand" href="index.html">ST<span>.</span></a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button><nav class="site-nav" id="site-nav"><a href="index.html">Home</a><a class="active" href="about.html">About</a><a href="work.html">Projects</a><a href="contact.html">Contact</a></nav><a class="header-link" href="contact.html">Let's talk <span>↗</span></a></header>
+  <main class="page-wrap inner-page">
+    <p class="eyebrow"><span class="status-dot"></span> THE PERSON BEHIND THE CODE</p>
+    <h1 class="page-title">A little more<br><span>about me.</span></h1>
+    <section class="about-layout">
+      <div class="about-photo"><img src="img/portrait.jpg" alt="Samir Tha"></div>
+      <div class="about-copy"><p class="lead">I'm Samir, a computer science student from Nepal with a curiosity for how technology works and how it can be used to create useful things.</p>
+        <p>I'm currently pursuing a BSc in Computer Science and Information Technology. My interests include web development, programming, artificial intelligence and the fundamentals that make software work.</p>
+        <p>I learn best by building, experimenting and improving through practice. This portfolio is a place to document that journey and share projects I'm proud of.</p>
+        <a class="button button-primary" href="mailto:shresthasamr00@gmail.com">Get in touch <span>↗</span></a>
+      </div>
+    </section>
+    <section class="content-section"><p class="eyebrow">TOOLS & TECHNOLOGIES</p><h2>What I'm learning<br><span>and working with.</span></h2>
+      <div class="skill-grid">
+        <div class="skill-group"><h3>Programming</h3><p>C · C++ · Python · Java · JavaScript</p></div>
+        <div class="skill-group"><h3>Web</h3><p>HTML · CSS · JavaScript · React</p></div>
+        <div class="skill-group"><h3>Data & Database</h3><p>MySQL · SQL · Jupyter Notebook</p></div>
+        <div class="skill-group"><h3>Tools & Foundations</h3><p>Git · GitHub · Data Structures · Computer Networks</p></div>
+      </div>
+      <p class="skill-note">This list reflects technologies I've studied or used in projects; I'm continuously expanding it.</p>
+    </section>
+    <section class="content-section learning-panel"><p class="eyebrow">CURRENTLY EXPLORING</p><h2>Always a work<br><span>in progress.</span></h2><div class="learning-list"><p><span>01</span> Frontend development & better user experiences</p><p><span>02</span> Python, machine learning & AI</p><p><span>03</span> Networking & software engineering fundamentals</p></div></section>
+  </main>
+  <footer class="site-footer page-wrap"><a class="brand" href="index.html">ST<span>.</span></a><p>Designed & built with curiosity.</p><p>© <span class="year"></span> Samir Tha</p></footer><script src="js/main.js"></script>
+</body></html>
