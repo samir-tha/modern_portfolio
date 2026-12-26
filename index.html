@@ -1,79 +1,90 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge"> <!-- Added for compatibility -->
-    <link rel="stylesheet" href="css/main.css">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/all.css" integrity="sha384-hWVjflwFxL6sNzntih27bfxkr27PmbbK/iSvJ+a4+0owXq79v+lsFkW54bOGbiDQ"
-        crossorigin="anonymous">
-    <title>Welcome to Samir Tha's Portfolio</title> <!-- More descriptive title -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Samir Tha — computer science student exploring software development, web technologies and artificial intelligence.">
+  <meta name="theme-color" content="#0b0d10">
+  <title>Samir Tha — Developer & CSIT Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
 </head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Samir Tha home">ST<span>.</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav">
+      <a class="active" href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="work.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="header-link" href="contact.html">Let's talk <span>↗</span></a>
+  </header>
 
-<body id="bg-img">
-    <header>
-        <div class="menu-btn">
-            <div class="btn-line"></div>
-            <div class="btn-line"></div>
-            <div class="btn-line"></div>
+  <main>
+    <section class="hero page-wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE STUDENT · NEPAL</p>
+        <h1>Hi, I'm<br><span class="name-accent">Samir Tha.</span></h1>
+        <p class="hero-lead">Curious by nature.<br>Building with <span>purpose.</span></p>
+        <p class="hero-description">I'm a BSc CSIT student interested in software development, web technologies and artificial intelligence. I enjoy learning how things work and turning ideas into practical projects.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="work.html">Explore my work <span>↗</span></a>
+          <a class="text-link" href="about.html">More about me <span>→</span></a>
         </div>
-
-        <nav class="menu">
-            <div class="menu-branding">
-                <div class="portrait"></div> <!-- Added branding section -->
-            </div>
-            <ul class="menu-nav">
-                <li class="nav-item current">
-                    <a href="index.html" class="nav-link">
-                        Home
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a href="about.html" class="nav-link">
-                        About Me
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a href="work.html" class="nav-link">
-                        My Work
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a href="contact.html" class="nav-link">
-                        How To Reach Me
-                    </a>
-                </li>
-            </ul>
-        </nav>
-    </header>
-
-    <main id="home">
-        <h1 class="lg-heading">
-            Samir <span class="text-secondary">Tha</span>
-        </h1>
-        <h2 class="sm-heading">
-            Web Developer, Programmer, Designer & Gamer
-        </h2>
-        <div class="icons">
-            <a href="https://x.com/Samir59343597">
-                <i class="fab fa-twitter fa-2x"></i>
-            </a>
-            <a href="https://www.facebook.com/sameer.shrestha.50999405/">
-                <i class="fab fa-facebook fa-2x"></i>
-            </a>
-            <a href="https://www.instagram.com/sameer__stha/">
-                <i class="fab fa-instagram fa-2x"></i>
-            </a>
-            <a href="#!">
-                <i class="fab fa-linkedin fa-2x"></i>
-            </a>
-            <a href="https://github.com/samir-tha">
-                <i class="fab fa-github fa-2x"></i>
-            </a>
+        <div class="hero-socials">
+          <a href="https://github.com/samir-tha" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="mailto:shresthasamr00@gmail.com">Email ↗</a>
         </div>
-    </main>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait-frame">
+          <img src="img/portrait.jpg" alt="Portrait of Samir Tha">
+        </div>
+        <div class="portrait-caption"><span>BASED IN</span><strong>Nepal 🇳🇵</strong></div>
+        <div class="visual-index">01 / INTRODUCTION</div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 — 04</span></div>
+    </section>
 
-    <script src="js/main.js"></script>
+    <section class="intro-strip page-wrap">
+      <p class="eyebrow">A LITTLE ABOUT MY APPROACH</p>
+      <p>I believe good work comes from <span>curiosity, consistency</span> and a willingness to keep learning.</p>
+      <a class="arrow-link" href="about.html">Get to know me <span>↗</span></a>
+    </section>
+
+    <section class="featured-section page-wrap">
+      <div class="section-heading">
+        <div><p class="eyebrow">SELECTED WORK</p><h2>Things I've been<br><span>working on.</span></h2></div>
+        <a class="text-link" href="work.html">All projects <span>↗</span></a>
+      </div>
+      <div class="featured-grid">
+        <article class="project-card">
+          <div class="project-number">01</div><div class="project-mark mark-cassette">SC<span>♪</span></div>
+          <p class="project-type">PERSONAL PROJECT · MUSIC</p><h3>Sangeet Cassette</h3>
+          <p>A Nepali music player concept inspired by the nostalgia of cassette tapes and local music culture.</p>
+          <span class="tag">Music player</span><span class="tag">UI / UX</span>
+        </article>
+        <article class="project-card">
+          <div class="project-number">02</div><div class="project-mark mark-crop">01<span>↗</span></div>
+          <p class="project-type">ACADEMIC PROJECT · MACHINE LEARNING</p><h3>Crop Recommendation</h3>
+          <p>A machine-learning project exploring data-driven crop recommendations from agricultural inputs.</p>
+          <a class="card-link" href="https://github.com/samir-tha/Crop-Recommendation-System" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+        </article>
+        <article class="project-card">
+          <div class="project-number">03</div><div class="project-mark mark-snake">S<span>↗</span></div>
+          <p class="project-type">PROGRAMMING PROJECT · C++</p><h3>Snake Game</h3>
+          <p>A classic game implementation built to practise programming fundamentals and graphics.</p>
+          <a class="card-link" href="https://github.com/samir-tha/snake-game-opengl-cpp" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer page-wrap"><a class="brand" href="index.html">ST<span>.</span></a><p>Designed & built with curiosity.</p><p>© <span class="year"></span> Samir Tha</p></footer>
+  <script src="js/main.js"></script>
 </body>
 </html>
